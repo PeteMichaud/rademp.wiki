@@ -14,12 +14,12 @@ The basic prereqs of being able to enter a state of radical empathy are:
 		* Stories the person tells you (conversations) -- an interesting aspect of this is the process of separating out the facts from the person’s story, and beginning to understand their relationship to reality. The facts the person shares about their experience is possibly useful (but also suspect), but the really useful data is how they relate to what they perceived.
 
 2. **Profound Non-judgement** 
-* Why is the habit of judging so deeply rooted?
+ * Why is the habit of judging so deeply rooted?
 	* Judgement was essential to survival in caveman days, however now (like the fear response) it is most often misapplied. Note that this is an effective thing to keep in mind to reduce judgement about judging.
 	* re: caveman days, if you misjudge the character of a stranger you could die-- he might save you from famine, or he might kill you. 
 	* judgement is essentially a protection mechanism -- to sit in non judgement requires trust. What if you fail to judge a person who is actually a threat?
-* our basic mode of operation is judgement. We can begin to subvert it by imagining situations where the trait or behavior we’re judging is actually useful. This is a very superficial, intellectual level of empathy, but it is a very useful and powerful entry point for non judgement, which is prerequisite for immersive empathy.   
-* Everyone is the hero of their own story
+ * our basic mode of operation is judgement. We can begin to subvert it by imagining situations where the trait or behavior we’re judging is actually useful. This is a very superficial, intellectual level of empathy, but it is a very useful and powerful entry point for non judgement, which is prerequisite for immersive empathy.   
+ * Everyone is the hero of their own story
 	* Everyone does their best with what they have
 	* People are not their behaviors. *People are a field of possibility*.
 		* gives you the full context of their way of being
