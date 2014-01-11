@@ -5,4 +5,4 @@
  * [The current state of empathy research - 1996](http://psycnet.apa.org/journals/cou/43/3/261)
  * [The historical roots of contemporary empathy research - 1984](http://psycnet.apa.org/psycinfo/1984-30305-001)
  * [Empathy: A social psychological approach - 1994 (high level overview of empathy research)](http://psycnet.apa.org/psycinfo/1993-98880-000)
- * [The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research](http://www.sciencedirect.com/science/article/pii/S0149763406000522)
+ * [The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research - 2006](http://www.sciencedirect.com/science/article/pii/S0149763406000522)
