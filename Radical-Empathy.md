@@ -3,6 +3,8 @@
 
 Teaching Empathy to professionals: psychologists, psychiatrists, counselors, etc
 
+A related field to this state is [Theory of Mind](http://en.wikipedia.org/wiki/Theory_of_mind)
+
 The basic prereqs of being able to enter a state of radical empathy are:
 
 1. **Having experience** - you must have enough experience with the person you want to empathize with to predict the person’s behavior.
