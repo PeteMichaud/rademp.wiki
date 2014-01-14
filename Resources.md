@@ -1,7 +1,7 @@
 # Articles
-  * [Brain research shows psychopathic criminals do not lack empathy](http://www.sciencedaily.com/releases/2013/07/130724200412.htm)(Read by: Chad)
-  * [The case against empathy](http://www.newyorker.com/arts/critics/atlarge/2013/05/20/130520crat_atlarge_bloom)(Read by: Chad)
-  * [What's wrong with empathy (response to Bloom's article)](http://www.psychologytoday.com/blog/good-thinking/201310/whats-wrong-empathy)(Read by: Chad)
+  * [Brain research shows psychopathic criminals do not lack empathy](http://www.sciencedaily.com/releases/2013/07/130724200412.htm) (Read by: Chad)
+  * [The case against empathy](http://www.newyorker.com/arts/critics/atlarge/2013/05/20/130520crat_atlarge_bloom) (Read by: Chad)
+  * [What's wrong with empathy (response to Bloom's article)](http://www.psychologytoday.com/blog/good-thinking/201310/whats-wrong-empathy) (Read by: Chad)
 
 # Websites
   * [Center for Building a Culture of Empathy](http://cultureofempathy.com)
