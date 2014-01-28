@@ -17,7 +17,7 @@
   * (Not Accessible)[Empathy: A social psychological approach - 1994 (high level overview of empathy research)](http://psycnet.apa.org/psycinfo/1993-98880-000) - emailed author
   * (Not Accessible)[The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research - 2006](http://www.sciencedirect.com/science/article/pii/S0149763406000522) - emailed author
   * (Not Accessible)[The Importance of Empathy in the Therapeutic Alliance - 2012](http://onlinelibrary.wiley.com/doi/10.1002/j.2164-490X.2003.tb00168.x/abstract) - emailed author
-  * (Not Accessible)[Revisioning empathy: Theory, research, and practice - 2001](http://www.researchgate.net/publication/233835836_Empathy-watson-final-dc/file/9fcfd50bffbfd052c2.doc)
+  * [Revisioning empathy: Theory, research, and practice - 2001](http://www.researchgate.net/publication/233835836_Empathy-watson-final-dc/file/9fcfd50bffbfd052c2.doc)
   * (Not Accessible)[The empathy cycle: Refinement of a nuclear concept - 1981](http://psycnet.apa.org/journals/cou/28/2/91)
   * [Empathy: Its ultimate and proximate bases (online scientific paper)](http://cogprints.org/1042/1/preston_de_waal.html)
   * [ A Multidimensional Approach to Individual Differences in Empathy - 1980](http://www.uv.es/~friasnav/Davis_1980.pdf)
