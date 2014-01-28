@@ -14,7 +14,7 @@
 # Scientific papers
   * (Not Accessible)([The current state of empathy research - 1996](http://psycnet.apa.org/journals/cou/43/3/261) - emailed auther
   * (Not Accessible)[The historical roots of contemporary empathy research - 1984](http://psycnet.apa.org/psycinfo/1984-30305-001) - can't find author email
-  * (Not Accessible)[Empathy: A social psychological approach - 1994 (high level overview of empathy research)](http://psycnet.apa.org/psycinfo/1993-98880-000)
+  * (Not Accessible)[Empathy: A social psychological approach - 1994 (high level overview of empathy research)](http://psycnet.apa.org/psycinfo/1993-98880-000) - emailed author
   * (Not Accessible)[The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research - 2006](http://www.sciencedirect.com/science/article/pii/S0149763406000522)
   * (Not Accessible)[The Importance of Empathy in the Therapeutic Alliance - 2012](http://onlinelibrary.wiley.com/doi/10.1002/j.2164-490X.2003.tb00168.x/abstract)
   * (Not Accessible)[Revisioning empathy: Theory, research, and practice - 2001](http://www.researchgate.net/publication/233835836_Empathy-watson-final-dc/file/9fcfd50bffbfd052c2.doc)
