@@ -23,20 +23,27 @@
   * [ A Multidimensional Approach to Individual Differences in Empathy - 1980](http://www.uv.es/~friasnav/Davis_1980.pdf)
 
 # Experts
-  * [Brene Brown](http://brenebrown.com/)
+  * (E-mail sent to cbbrown@uh.edu)[Brene Brown](http://brenebrown.com/)
     * [TED Talk](http://www.ted.com/talks/view/lang/en//id/1042)
-  * [Simon Baron-Cohen (he's Sasha's cousin, apparently)](http://www.autismresearchcentre.com/people_baron-cohen)
-  * [Sam Richards](http://en.wikipedia.org/wiki/Sam_Richards_(sociologist))
+    * Office Number: 713-743-8119
+  * (E-mail sent to sb205@cam.ac.uk)[Simon Baron-Cohen (he's Sasha's cousin, apparently)](http://www.autismresearchcentre.com/people_baron-cohen)
+    * Office Number: +44 (0)1223 3 39921 (Trinity College)
+  * (E-mail sent to iunlearn@psu.edu)[Sam Richards](http://en.wikipedia.org/wiki/Sam_Richards_(sociologist))
     * [A Radical Experiment in Empathy](http://www.ted.com/talks/view/lang/en//id/1125)
-  * [Joan Halifax](http://www.upaya.org/about/roshi/)
+    * Office Number: 814-863-7456
+  * (didn't find her direct address yet)[Joan Halifax](http://www.upaya.org/about/roshi/)
     * [Wikipedia Entry](http://en.wikipedia.org/wiki/Joan_Halifax)
     * [Compassion and the true meaning of empathy](http://www.ted.com/talks/view/lang/en//id/1216)
-  * [Jeremy Rifkin](http://www.foet.org/JeremyRifkin.htm)
+    * Twitter: @jhalifax
+    * Upaya Zen Center: 505-986-8518 (upaya@upaya.org)
+  * [(E-mail sent to jrifkin@foet.org)Jeremy Rifkin](http://www.foet.org/JeremyRifkin.htm)
     * [Wikipedia Entry](http://en.wikipedia.org/wiki/Jeremy_Rifkin)
     * [The Empathic Civilization](http://www.youtube.com/watch?v=l7AWnfFRc7g)
-  * [Paul Zak](http://www.cgu.edu/pages/473.asp)
+    * FOET Office Line: 301-656-6272
+  * (E-mail sent to Paul.Zak@cgu.edu)[Paul Zak](http://www.cgu.edu/pages/473.asp)
     * [Trust, morality -- and oxytocin?](http://www.ted.com/talks/view/lang/en//id/1259)
     * [Wikipedia Entry](http://en.wikipedia.org/wiki/Paul_J._Zak)
     * [The Moral Molecule](http://www.moralmolecule.com/)
     * [Center for Neuroeconomic Studies](http://www.neuroeconomicstudies.org/lab-members/faculty)
     * [PaulZak.com](http://www.pauljzak.com/)
+    * Office Number: 909-621-8788
