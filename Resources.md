@@ -36,10 +36,11 @@
     * [Compassion and the true meaning of empathy](http://www.ted.com/talks/view/lang/en//id/1216)
     * Twitter: @jhalifax
     * Upaya Zen Center: 505-986-8518 (upaya@upaya.org)
-  * [(E-mail sent to jrifkin@foet.org)Jeremy Rifkin](http://www.foet.org/JeremyRifkin.htm)
+  * [Jeremy Rifkin](http://www.foet.org/JeremyRifkin.htm)
     * [Wikipedia Entry](http://en.wikipedia.org/wiki/Jeremy_Rifkin)
     * [The Empathic Civilization](http://www.youtube.com/watch?v=l7AWnfFRc7g)
     * FOET Office Line: 301-656-6272
+    * (Reponded to my e-mail to jrifkin@foet.org, but couldn't help)
   * (E-mail sent to Paul.Zak@cgu.edu)[Paul Zak](http://www.cgu.edu/pages/473.asp)
     * [Trust, morality -- and oxytocin?](http://www.ted.com/talks/view/lang/en//id/1259)
     * [Wikipedia Entry](http://en.wikipedia.org/wiki/Paul_J._Zak)
@@ -47,3 +48,6 @@
     * [Center for Neuroeconomic Studies](http://www.neuroeconomicstudies.org/lab-members/faculty)
     * [PaulZak.com](http://www.pauljzak.com/)
     * Office Number: 909-621-8788
+    * Responded to email to Paul.Zak@cgu.edu with:
+      * [Storytelling, Empathy, Oxytocin](media/paul-zak-empathy-oxytocin.mp4)
+      * [Hacking the Happiness Molecule](media/paul-zak-hacking-the-happiness-molecule.pdf)
