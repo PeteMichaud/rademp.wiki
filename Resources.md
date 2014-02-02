@@ -21,6 +21,7 @@
   * (Not Accessible)[The empathy cycle: Refinement of a nuclear concept - 1981](http://psycnet.apa.org/journals/cou/28/2/91) - passed on our contact info to Dean's office, waiting for reply from author
   * [Empathy: Its ultimate and proximate bases (online scientific paper)](http://cogprints.org/1042/1/preston_de_waal.html)
   * [ A Multidimensional Approach to Individual Differences in Empathy - 1980](http://www.uv.es/~friasnav/Davis_1980.pdf)
+  * (Not Accessible)[Differential pattern of functional brain plasticity after compassion and empathy training](http://scan.oxfordjournals.org/content/early/2013/05/09/scan.nst060) - 2013
 
 # Experts
   * (E-mail sent to cbbrown@uh.edu)[Brene Brown](http://brenebrown.com/)
