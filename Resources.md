@@ -22,6 +22,9 @@
   * [Empathy: Its ultimate and proximate bases (online scientific paper)](http://cogprints.org/1042/1/preston_de_waal.html)
   * [ A Multidimensional Approach to Individual Differences in Empathy - 1980](http://www.uv.es/~friasnav/Davis_1980.pdf)
   * (Not Accessible)[Differential pattern of functional brain plasticity after compassion and empathy training](http://scan.oxfordjournals.org/content/early/2013/05/09/scan.nst060) - 2013
+  * (Not Accessible)[Empathy circuits](http://www.sciencedirect.com/science/article/pii/S0959438812001651) - 2013
+  * (Not Accessible)[The Neural Basis of Empathy](http://www.annualreviews.org/doi/abs/10.1146/annurev-neuro-062111-150536) - 2012
+  * (Not Accessible)[The Social Neuroscience of Empathy](http://onlinelibrary.wiley.com/doi/10.1111/j.1749-6632.2009.04418.x/abstract) - 2009
 
 # Experts
   * (E-mail sent to cbbrown@uh.edu)[Brene Brown](http://brenebrown.com/)
