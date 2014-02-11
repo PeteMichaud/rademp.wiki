@@ -23,6 +23,7 @@
   * [[2009 - The Social Neuroscience of Empathy|2009-The-Social-Neuroscience-of-Empathy]]
   * [[2009 - Empathy: A Social Cognitive Neuroscience Approach|2009-rameson-empathy-a-social-cognitive-neuroscience-approach]]
   * [[2007 - The Neutral Substrate of Human Empathy|2007-lamm-the-neural-substrate-of-human-empathy]]
+  * [[2007 - Mirror-touch synesthesia is linked with empathy|2007-banissy-mirror-touch-synesthesia-is-linked-with-empathy]]
   * [[2006 - The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research|2006-singer-neuronal-basis-and-ontogeny-of-empathy]]
   * [[2006 - Cognitive Empathy and Emotional Empathy in Human Behavior and Evolution|2006-smith-cognitive-empathy-and-emotional-empathy-in-human-behavior-and-evolution]]
   * [[2005 - Impaired "Affective Theory of Mind" Is Associated with Right Ventromedial Prefrontal Damage|2005-tsoory-impaired-affective-theory-of-mind]]
