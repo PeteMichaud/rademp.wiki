@@ -22,6 +22,7 @@
   * [[2011 - Empathy in cognitive behavioral therapy and supervision|2011-vyskocilova-empathy-in-cognitive-behavioral-therapy-and-supervision]]
   * [[2009 - The Social Neuroscience of Empathy|2009-The-Social-Neuroscience-of-Empathy]]
   * [[2009 - Empathy: A Social Cognitive Neuroscience Approach|2009-rameson-empathy-a-social-cognitive-neuroscience-approach]]
+  * [[2008 - Empathy Hurts|2008-loggia-empathy-hurts]]
   * [[2007 - The Neutral Substrate of Human Empathy|2007-lamm-the-neural-substrate-of-human-empathy]]
   * [[2007 - Mirror-touch synesthesia is linked with empathy|2007-banissy-mirror-touch-synesthesia-is-linked-with-empathy]]
   * [[2006 - The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research|2006-singer-neuronal-basis-and-ontogeny-of-empathy]]
