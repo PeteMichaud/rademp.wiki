@@ -18,6 +18,7 @@
   * [2012 - The Importance of Empathy in the Therapeutic Alliance](http://onlinelibrary.wiley.com/doi/10.1002/j.2164-490X.2003.tb00168.x/abstract)
     * Not Accessible - requested paper copy from author
   * [[2009 - The Social Neuroscience of Empathy|2009-The-Social-Neuroscience-of-Empathy]]
+  * [[2007 - The Neutral Substrate of Human Empathy|2007-lamm-the-neural-substrate-of-human-empathy]]
   * [[2006 - The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research|2006-singer-neuronal-basis-and-ontogeny-of-empathy]]
   * [2001 - Revisioning empathy: Theory, research, and practice](http://www.researchgate.net/publication/233835836_Empathy-watson-final-dc/file/9fcfd50bffbfd052c2.doc)
   * [2001 - Empathy: Its ultimate and proximate bases (online scientific paper)](http://cogprints.org/1042/1/preston_de_waal.html)
