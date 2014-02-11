@@ -12,19 +12,24 @@
   * [Empathy vs. Sympathy](http://www.diffen.com/difference/Empathy_vs_Sympathy)
 
 # Scientific papers
-  * (Not Accessible)([The current state of empathy research - 1996](http://psycnet.apa.org/journals/cou/43/3/261) - emailed auther
-  * (Not Accessible)[The historical roots of contemporary empathy research - 1984](http://psycnet.apa.org/psycinfo/1984-30305-001) - can't find author email
-  * (Not Accessible)[Empathy: A social psychological approach - 1994 (high level overview of empathy research)](http://psycnet.apa.org/psycinfo/1993-98880-000) - only available as a hard copy book, in inquiry about purchasing.
-  * [[2006, Singer, The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research|2006-singer-neuronal-basis-and-ontogeny-of-empathy]]
-  * (Not Accessible)[The Importance of Empathy in the Therapeutic Alliance - 2012](http://onlinelibrary.wiley.com/doi/10.1002/j.2164-490X.2003.tb00168.x/abstract) - requested paper copy from author
-  * [Revisioning empathy: Theory, research, and practice - 2001](http://www.researchgate.net/publication/233835836_Empathy-watson-final-dc/file/9fcfd50bffbfd052c2.doc)
-  * (Not Accessible)[The empathy cycle: Refinement of a nuclear concept - 1981](http://psycnet.apa.org/journals/cou/28/2/91) - passed on our contact info to Dean's office, waiting for reply from author
-  * [Empathy: Its ultimate and proximate bases (online scientific paper)](http://cogprints.org/1042/1/preston_de_waal.html)
-  * [ A Multidimensional Approach to Individual Differences in Empathy - 1980](http://www.uv.es/~friasnav/Davis_1980.pdf)
-  * [[Differential pattern of functional brain plasticity after compassion and empathy training|2013-singer-differential-pattern-of-functional-brain-plasticity-after-compassion-and-empathy-training]] - 2013
-  * [[Empathy circuits - 2013|2013-Empathy-circuits]]
-  * [[The Neural Basis of Empathy - 2012|2012-The-Neural-Basis-of-Empathy]]
-  * [[The Social Neuroscience of Empathy - 2009|2009-The-Social-Neuroscience-of-Empathy]]
+  * ([1996 - The current state of empathy research - 1996](http://psycnet.apa.org/journals/cou/43/3/261)
+    * Not Accessible - emailed author
+  * [1984 - The historical roots of contemporary empathy research - 1984](http://psycnet.apa.org/psycinfo/1984-30305-001)
+    * Not Accessible - can't find author email
+  * [1994 - Empathy: A social psychological approach - 1994 (high level overview of empathy research)](http://psycnet.apa.org/psycinfo/1993-98880-000)
+    * Not Accessible - only available as a hard copy book, in inquiry about purchasing
+  * [[2006 - Singer, The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research|2006-singer-neuronal-basis-and-ontogeny-of-empathy]]
+  * [2012 - The Importance of Empathy in the Therapeutic Alliance](http://onlinelibrary.wiley.com/doi/10.1002/j.2164-490X.2003.tb00168.x/abstract)
+    * Not Accessible - requested paper copy from author
+  * [2001 - Revisioning empathy: Theory, research, and practice](http://www.researchgate.net/publication/233835836_Empathy-watson-final-dc/file/9fcfd50bffbfd052c2.doc)
+  * [1981 - The empathy cycle: Refinement of a nuclear concept](http://psycnet.apa.org/journals/cou/28/2/91)
+    * Not Accessible - passed on our contact info to Dean's office, waiting for reply from author
+  * [2001 - Empathy: Its ultimate and proximate bases (online scientific paper)](http://cogprints.org/1042/1/preston_de_waal.html)
+  * [1980 - A Multidimensional Approach to Individual Differences in Empathy](http://www.uv.es/~friasnav/Davis_1980.pdf)
+  * [[2013 - Differential pattern of functional brain plasticity after compassion and empathy training|2013-singer-differential-pattern-of-functional-brain-plasticity-after-compassion-and-empathy-training]]
+  * [[2013 - Empathy circuits|2013-Empathy-circuits]]
+  * [[2012 - The Neural Basis of Empathy|2012-The-Neural-Basis-of-Empathy]]
+  * [[2009 - The Social Neuroscience of Empathy|2009-The-Social-Neuroscience-of-Empathy]]
 
 
 # Experts
