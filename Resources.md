@@ -34,6 +34,7 @@
   * [[2005 - Transcranial magnetic stimulation|2005-avenanti-transcranial-magnetic-stimulation]]
   * [[2005 - The painful side of empathy|2005-singer-the-painful-side-of-empathy]]
   * [[2005 - Impaired "Affective Theory of Mind" Is Associated with Right Ventromedial Prefrontal Damage|2005-tsoory-impaired-affective-theory-of-mind]]
+  * [[2004 - What Is Empathy, and How Can It Be Promoted during Clinical Clerkships?|2004-benbassat-clinical-clerkships]]
   * [[2002 - The Effects of Perspective Taking on Motivations for Helping|2002-maner-the-effects-of-perspective-taking-on-motivations-for-helping]]
   * [2001 - Revisioning empathy: Theory, research, and practice](http://www.researchgate.net/publication/233835836_Empathy-watson-final-dc/file/9fcfd50bffbfd052c2.doc)
   * [2001 - Empathy: Its ultimate and proximate bases (online scientific paper)](http://cogprints.org/1042/1/preston_de_waal.html)
