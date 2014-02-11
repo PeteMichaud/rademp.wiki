@@ -3,6 +3,7 @@
 Alessio Avenanti, Domenica Bueti, Gaspare Galati, Salvatore M Aglioti
 
 [PDF of Full Paper](media/2005-avenanti-transcranial-magnetic-stimulation.pdf)
+[PDF of Supplement](media/2005-avenanti-transcranial-magnetic-stimulation-supplement.pdf)
 
 ## Abstract
 
