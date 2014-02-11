@@ -32,6 +32,7 @@
     * Not Accessible - only available as a hard copy book, in inquiry about purchasing
   * [1984 - The historical roots of contemporary empathy research](http://psycnet.apa.org/psycinfo/1984-30305-001)
     * Not Accessible - can't find author email
+  * [[1982 - Introspection, Empathy, and the Semi-Circle of Mental Health|1982-kohut-introspection-empathy-and-the-semi-circle-of-mental-health]]
   * [1981 - The empathy cycle: Refinement of a nuclear concept](http://psycnet.apa.org/journals/cou/28/2/91)
     * Not Accessible - passed on our contact info to Dean's office, waiting for reply from author
   * [1980 - A Multidimensional Approach to Individual Differences in Empathy](http://www.uv.es/~friasnav/Davis_1980.pdf)
