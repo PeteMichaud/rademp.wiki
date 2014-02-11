@@ -26,6 +26,7 @@
   * [[2008 - Empathy Hurts|2008-loggia-empathy-hurts]]
   * [[2007 - The Neutral Substrate of Human Empathy|2007-lamm-the-neural-substrate-of-human-empathy]]
   * [[2007 - Mirror-touch synesthesia is linked with empathy|2007-banissy-mirror-touch-synesthesia-is-linked-with-empathy]]
+  * [[2006 - The Sensorimotor Side of Empathy for Pain|2006-avenanti-the-sensorimotor-side-of-empathy-for-pain]]
   * [[2006 - The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research|2006-singer-neuronal-basis-and-ontogeny-of-empathy]]
   * [[2006 - Cognitive Empathy and Emotional Empathy in Human Behavior and Evolution|2006-smith-cognitive-empathy-and-emotional-empathy-in-human-behavior-and-evolution]]
   * [[2005 - The painful side of empathy|2005-singer-the-painful-side-of-empathy]]
