@@ -12,6 +12,7 @@
   * [Empathy vs. Sympathy](http://www.diffen.com/difference/Empathy_vs_Sympathy)
 
 # Scientific papers
+  * [[2013 - Exposure to violence reduces empathetic responses to other’s pain|2013-guo-exposure-to-violence-reduces-empathetic-responses-to-others-pain]]
   * [[2013 - Is Low Therapist Empathy Toxic?|2013-moyers-is-low-therapist-empathy-toxic]]
     * Not Accessible
   * [[2013 - Differential pattern of functional brain plasticity after compassion and empathy training|2013-singer-differential-pattern-of-functional-brain-plasticity-after-compassion-and-empathy-training]]
