@@ -41,6 +41,7 @@
     * Not Accessible - emailed author
   * [1994 - Empathy: A social psychological approach (high level overview of empathy research)](http://psycnet.apa.org/psycinfo/1993-98880-000)
     * Not Accessible - only available as a hard copy book, in inquiry about purchasing
+  * [[1990 - What Is Empathy, and Can Empathy Be Taught?|1990-davis-what-is-empathy-and-can-empathy-be-taught]]
   * [1984 - The historical roots of contemporary empathy research](http://psycnet.apa.org/psycinfo/1984-30305-001)
     * Not Accessible - can't find author email
   * [[1982 - Introspection, Empathy, and the Semi-Circle of Mental Health|1982-kohut-introspection-empathy-and-the-semi-circle-of-mental-health]]
