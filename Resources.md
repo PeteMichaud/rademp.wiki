@@ -26,6 +26,7 @@
   * [[2005 - Impaired "Affective Theory of Mind" Is Associated with Right Ventromedial Prefrontal Damage|2005-tsoory-impaired-affective-theory-of-mind]]
   * [2001 - Revisioning empathy: Theory, research, and practice](http://www.researchgate.net/publication/233835836_Empathy-watson-final-dc/file/9fcfd50bffbfd052c2.doc)
   * [2001 - Empathy: Its ultimate and proximate bases (online scientific paper)](http://cogprints.org/1042/1/preston_de_waal.html)
+  * [[2009 - Empathy: A Social Cognitive Neuroscience Approach|2009-rameson-empathy-a-social-cognitive-neuroscience-approach]]
   * [1996 - The current state of empathy research](http://psycnet.apa.org/journals/cou/43/3/261)
     * Not Accessible - emailed author
   * [1994 - Empathy: A social psychological approach (high level overview of empathy research)](http://psycnet.apa.org/psycinfo/1993-98880-000)
