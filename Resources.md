@@ -24,6 +24,7 @@
   * [[2009 - The Social Neuroscience of Empathy|2009-The-Social-Neuroscience-of-Empathy]]
   * [[2009 - Empathy: A Social Cognitive Neuroscience Approach|2009-rameson-empathy-a-social-cognitive-neuroscience-approach]]
   * [[2008 - Empathy Hurts|2008-loggia-empathy-hurts]]
+  * [[2007 - Age norms for impulsiveness, venturesomeness and empathy in adults|2007-eysenck-age-norms-for-impulsiveness]]
   * [[2007 - Stealing the Pain of Others|2007-razack-stealing-the-pain-of-others]]
   * [[2007 - The Neutral Substrate of Human Empathy|2007-lamm-the-neural-substrate-of-human-empathy]]
   * [[2007 - Mirror-touch synesthesia is linked with empathy|2007-banissy-mirror-touch-synesthesia-is-linked-with-empathy]]
