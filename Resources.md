@@ -22,7 +22,7 @@
   * [Empathy: Its ultimate and proximate bases (online scientific paper)](http://cogprints.org/1042/1/preston_de_waal.html)
   * [ A Multidimensional Approach to Individual Differences in Empathy - 1980](http://www.uv.es/~friasnav/Davis_1980.pdf)
   * [[Differential pattern of functional brain plasticity after compassion and empathy training|papers/2013-singer-differential-pattern-of-functional-brain-plasticity-after-compassion-and-empathy-training]] - 2013
-  * [[Empathy circuits|papers/Empathy-circuits]] - 2013
+  * [Empathy circuits](papers/Empathy-circuits) - 2013
   * [[The Neural Basis of Empathy|papers/The-Neural-Basis-of-Empathy]] - 2012
   * [[The Social Neuroscience of Empathy|papers/The-Social-Neuroscience-of-Empathy]] - 2009
 
