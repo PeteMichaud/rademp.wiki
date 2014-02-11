@@ -17,6 +17,7 @@
   * [[2012 - The Neural Basis of Empathy|2012-The-Neural-Basis-of-Empathy]]
   * [2012 - The Importance of Empathy in the Therapeutic Alliance](http://onlinelibrary.wiley.com/doi/10.1002/j.2164-490X.2003.tb00168.x/abstract)
     * Not Accessible - requested paper copy from author
+  * [[2011 - Empathy in cognitive behavioral therapy and supervision|2011-vyskocilova-empathy-in-cognitive-behavioral-therapy-and-supervision]]
   * [[2009 - The Social Neuroscience of Empathy|2009-The-Social-Neuroscience-of-Empathy]]
   * [[2007 - The Neutral Substrate of Human Empathy|2007-lamm-the-neural-substrate-of-human-empathy]]
   * [[2006 - The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research|2006-singer-neuronal-basis-and-ontogeny-of-empathy]]
