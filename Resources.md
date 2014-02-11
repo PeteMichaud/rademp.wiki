@@ -12,6 +12,8 @@
   * [Empathy vs. Sympathy](http://www.diffen.com/difference/Empathy_vs_Sympathy)
 
 # Scientific papers
+  * [[2013 - Is Low Therapist Empathy Toxic?|2013-moyers-is-low-therapist-empathy-toxic]]
+    * Not Accessible
   * [[2013 - Differential pattern of functional brain plasticity after compassion and empathy training|2013-singer-differential-pattern-of-functional-brain-plasticity-after-compassion-and-empathy-training]]
   * [[2013 - Empathy circuits|2013-Empathy-circuits]]
   * [[2012 - The Neural Basis of Empathy|2012-The-Neural-Basis-of-Empathy]]
