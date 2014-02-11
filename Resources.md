@@ -15,13 +15,14 @@
   * (Not Accessible)([The current state of empathy research - 1996](http://psycnet.apa.org/journals/cou/43/3/261) - emailed auther
   * (Not Accessible)[The historical roots of contemporary empathy research - 1984](http://psycnet.apa.org/psycinfo/1984-30305-001) - can't find author email
   * (Not Accessible)[Empathy: A social psychological approach - 1994 (high level overview of empathy research)](http://psycnet.apa.org/psycinfo/1993-98880-000) - only available as a hard copy book, in inquiry about purchasing.
-  * [[2006, Singer, The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research|2006-singer-neuronal-basis-and-ontogeny-of-empathy]]
+  * [[2006, Singer, The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research|papers/2006-singer-neuronal-basis-and-ontogeny-of-empathy]]
   * (Not Accessible)[The Importance of Empathy in the Therapeutic Alliance - 2012](http://onlinelibrary.wiley.com/doi/10.1002/j.2164-490X.2003.tb00168.x/abstract) - requested paper copy from author
   * [Revisioning empathy: Theory, research, and practice - 2001](http://www.researchgate.net/publication/233835836_Empathy-watson-final-dc/file/9fcfd50bffbfd052c2.doc)
   * (Not Accessible)[The empathy cycle: Refinement of a nuclear concept - 1981](http://psycnet.apa.org/journals/cou/28/2/91) - passed on our contact info to Dean's office, waiting for reply from author
   * [Empathy: Its ultimate and proximate bases (online scientific paper)](http://cogprints.org/1042/1/preston_de_waal.html)
   * [ A Multidimensional Approach to Individual Differences in Empathy - 1980](http://www.uv.es/~friasnav/Davis_1980.pdf)
   * (Not Accessible)[Differential pattern of functional brain plasticity after compassion and empathy training](http://scan.oxfordjournals.org/content/early/2013/05/09/scan.nst060) - 2013
+
 
 # Experts
   * (E-mail sent to cbbrown@uh.edu)[Brene Brown](http://brenebrown.com/)
@@ -42,7 +43,7 @@
     * [The Empathic Civilization](http://www.youtube.com/watch?v=l7AWnfFRc7g)
     * FOET Office Line: 301-656-6272
     * (Reponded to my e-mail to jrifkin@foet.org, but couldn't help)
-  * (E-mail sent to Paul.Zak@cgu.edu)[Paul Zak](http://www.cgu.edu/pages/473.asp)
+  * [Paul Zak](http://www.cgu.edu/pages/473.asp)
     * [Trust, morality -- and oxytocin?](http://www.ted.com/talks/view/lang/en//id/1259)
     * [Wikipedia Entry](http://en.wikipedia.org/wiki/Paul_J._Zak)
     * [The Moral Molecule](http://www.moralmolecule.com/)
