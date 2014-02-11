@@ -23,6 +23,7 @@
   * [[2009 - The Social Neuroscience of Empathy|2009-The-Social-Neuroscience-of-Empathy]]
   * [[2007 - The Neutral Substrate of Human Empathy|2007-lamm-the-neural-substrate-of-human-empathy]]
   * [[2006 - The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research|2006-singer-neuronal-basis-and-ontogeny-of-empathy]]
+  * [[2005 - Impaired "Affective Theory of Mind" Is Associated with Right Ventromedial Prefrontal Damage|2005-tsoory-impaired-affective-theory-of-mind]]
   * [2001 - Revisioning empathy: Theory, research, and practice](http://www.researchgate.net/publication/233835836_Empathy-watson-final-dc/file/9fcfd50bffbfd052c2.doc)
   * [2001 - Empathy: Its ultimate and proximate bases (online scientific paper)](http://cogprints.org/1042/1/preston_de_waal.html)
   * [1996 - The current state of empathy research](http://psycnet.apa.org/journals/cou/43/3/261)
