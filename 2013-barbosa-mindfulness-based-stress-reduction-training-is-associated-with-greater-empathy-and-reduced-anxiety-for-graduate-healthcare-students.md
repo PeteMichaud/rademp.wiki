@@ -1,0 +1,1 @@
+[[media/2013-barbosa-mindfulness-based-stress-reduction-training-is-associated-with-greater-empathy-and-reduced-anxiety-for-graduate-healthcare-students.pdf|Full PDF of paper]]
