@@ -12,6 +12,8 @@
   * [Empathy vs. Sympathy](http://www.diffen.com/difference/Empathy_vs_Sympathy)
 
 # Scientific papers
+  * [[2013 - The role of automaticity and attention in neural processes underlying empathy for happiness, sadness, and anxiety|2013-morelli-the-role-of-automaticity-and-attention-in-neural-processes-underlying-empathy-for-happiness-sadness-and-anxiety
+]]
   * [[2013 - How interpersonal power affects empathic accuracy: differential roles of mentalizing vs. mirroring?|2013-bombari-how-interpersonal-power-affects-empathic-accuracy-differential-roles-of-mentalizing-vs-mirroring]]
   * [[2013 - Dynamic functional integration of distinct neural empathy systems|http://scan.oxfordjournals.org/content/9/1/1.short]]
     * Not Accessible - emailed author
