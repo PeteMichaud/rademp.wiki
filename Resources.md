@@ -14,6 +14,8 @@
 # Scientific papers
   * [[2013 - Dynamic functional integration of distinct neural empathy systems|http://scan.oxfordjournals.org/content/9/1/1.short]]
     * Not Accessible - emailed author
+  * [[2013 - Aging, Empathy, and Prosociality|http://psychsocgerontology.oxfordjournals.org/content/early/2013/10/04/geronb.gbt091.short]]
+    * Not Accessible - emailed author
   * [[2013 - Mindfulness-based stress reduction training is associated with greater empathy and reduced anxiety for graduate healthcare students|2013-barbosa-mindfulness-based-stress-reduction-training-is-associated-with-greater-empathy-and-reduced-anxiety-for-graduate-healthcare-students]]
   * [[2013 - On the distinction of empathic and vicarious emotions|2013-paulus-on-the-distinction-of-empathic-and-vicarious-emotions]]
   * [[2013 - Understanding Other Minds: Perspectives from developmental social neuroscience|http://books.google.com/books?hl=en&lr=&id=3nloAgAAQBAJ&oi=fnd&pg=PP1&dq=Baron-Cohen+empathy+2013&ots=DjwsSUmuD3&sig=obhvQYvGtt3zpi7LrN6Bggkx0_k#v=onepage&q=Baron-Cohen%20empathy%202013&f=false]]
