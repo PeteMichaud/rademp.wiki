@@ -1,0 +1,1 @@
+[[PDF of paper|media/2005-jackson-empathy-examined-through-the-neural-mechanisms-involved-in-imagining-how-i-feel-versus-how-you-feel-pain.pdf]]
