@@ -40,6 +40,8 @@
   * [[2002 - The Effects of Perspective Taking on Motivations for Helping|2002-maner-the-effects-of-perspective-taking-on-motivations-for-helping]]
   * [2001 - Revisioning empathy: Theory, research, and practice](http://www.researchgate.net/publication/233835836_Empathy-watson-final-dc/file/9fcfd50bffbfd052c2.doc)
   * [2001 - Empathy: Its ultimate and proximate bases (online scientific paper)](http://cogprints.org/1042/1/preston_de_waal.html)
+  * [1998 - Frontal Lobe Contributions to Theory of Mind](http://www.mitpressjournals.org/doi/abs/10.1162/089892998562942)
+    * Not Accessible - emailed author
   * [1996 - The current state of empathy research](http://psycnet.apa.org/journals/cou/43/3/261)
     * Not Accessible - emailed author
   * [1994 - Empathy: A social psychological approach (high level overview of empathy research)](http://psycnet.apa.org/psycinfo/1993-98880-000)
