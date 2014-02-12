@@ -22,6 +22,7 @@
   * [2012 - The Importance of Empathy in the Therapeutic Alliance](http://onlinelibrary.wiley.com/doi/10.1002/j.2164-490X.2003.tb00168.x/abstract)
     * Not Accessible - requested paper copy from author
   * [[2011 - Empathy in cognitive behavioral therapy and supervision|2011-vyskocilova-empathy-in-cognitive-behavioral-therapy-and-supervision]]
+  * [[2010 - Shared Neural Circuits for Mentalizing about the Self and Others|2010-baren-cohen-shared-neural-circuits-for-mentalizing-about-the-self-and-others]]
   * [[2009 - The Social Neuroscience of Empathy|2009-The-Social-Neuroscience-of-Empathy]]
   * [[2009 - Empathy: A Social Cognitive Neuroscience Approach|2009-rameson-empathy-a-social-cognitive-neuroscience-approach]]
   * [[2008 - Empathy Hurts|2008-loggia-empathy-hurts]]
