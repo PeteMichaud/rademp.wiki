@@ -12,6 +12,8 @@
   * [Empathy vs. Sympathy](http://www.diffen.com/difference/Empathy_vs_Sympathy)
 
 # Scientific papers
+  * [[2014 - Reply: Spontaneous versus deliberate vicarious representations: different routes to empathy in psychopathy and autism|http://brain.oxfordjournals.org/content/early/2014/02/05/brain.awt376.extract]]
+    * Not available - emailed author
   * [[2013 - The role of automaticity and attention in neural processes underlying empathy for happiness, sadness, and anxiety|2013-morelli-the-role-of-automaticity-and-attention-in-neural-processes-underlying-empathy-for-happiness-sadness-and-anxiety]]
   * [[2013 - How interpersonal power affects empathic accuracy: differential roles of mentalizing vs. mirroring?|2013-bombari-how-interpersonal-power-affects-empathic-accuracy-differential-roles-of-mentalizing-vs-mirroring]]
   * [[2013 - Dynamic functional integration of distinct neural empathy systems|http://scan.oxfordjournals.org/content/9/1/1.short]]
