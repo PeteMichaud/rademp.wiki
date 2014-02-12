@@ -1,0 +1,1 @@
+[[PDF of paper|media/2010-janowski-empathic-choice-involves-vmpfc-value-signals-that-are-modulated-by-social-processing-implemented-in-ipl.pdf]]
