@@ -1,0 +1,1 @@
+[[PDF of paper|media/2009-decety-the-blame-game-the-effect-of-responsibility-and-social-stigma-on-empathy-for-pain.pdf]]
