@@ -39,6 +39,7 @@
     * Not Accessible - requested paper copy from author
   * [[2012 - The Neural Correlates of Empathy: Experience, Automaticity, and Prosocial Behavior|http://www.mitpressjournals.org/doi/abs/10.1162/jocn_a_00130]]
     * emailed author
+  * [[2011 - Meta-analytic evidence for common and distinct neural networks associated with directly experienced pain and empathy for pain|2011-lamm-meta-analytic-evidence-for-common-and-distinct-neural-networks-associated-with-directly-experienced-pain-and-empathy-for-pain]]
   * [[2011 - Empathy in cognitive behavioral therapy and supervision|2011-vyskocilova-empathy-in-cognitive-behavioral-therapy-and-supervision]]
   * [[2010 - Empathic choice involves vmPFC value signals that are modulated by social processing implemented in IPL|2010-janowski-empathic-choice-involves-vmpfc-value-signals-that-are-modulated-by-social-processing-implemented-in-ipl]]
   * [[2010 - Shared Neural Circuits for Mentalizing about the Self and Others|2010-baren-cohen-shared-neural-circuits-for-mentalizing-about-the-self-and-others]]
