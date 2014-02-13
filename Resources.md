@@ -34,7 +34,7 @@
   * [[2013 - Empathy circuits|2013-Empathy-circuits]]
   * [[2012 - The neuroscience of empathy: progress, pitfalls and promise|2012-zaki-the-neuroscience-of-empathy-progress-pitfalls-and-promise]]
   * [[2012 - The Neural Basis of Empathy|2012-The-Neural-Basis-of-Empathy]]
-  * [[2012 - Empathic Concern and Perspective Taking: Linear and Quadratic Effects of Age Across the Adult Life Span|http://psychsocgerontology.oxfordjournals.org/content/68/2/168.short]]
+  * [[2012 - Empathic Concern and Perspective Taking: Linear and Quadratic Effects of Age Across the Adult Life Span|2012-obrien-empathic-concern-and-perspective-taking-linear-and-quadratic-effects-of-age-across-the-adult-life-span]]
     * Not accessible - emailed author
   * [2012 - The Importance of Empathy in the Therapeutic Alliance](http://onlinelibrary.wiley.com/doi/10.1002/j.2164-490X.2003.tb00168.x/abstract)
     * Not Accessible - requested paper copy from author
