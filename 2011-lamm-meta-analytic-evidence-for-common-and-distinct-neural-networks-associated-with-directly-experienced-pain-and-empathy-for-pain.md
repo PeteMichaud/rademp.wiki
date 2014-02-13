@@ -1,0 +1,1 @@
+[[PDF of paper|media/2011-lamm-meta-analytic-evidence-for-common-and-distinct-neural-networks-associated-with-directly-experienced-pain-and-empathy-for-pain.pdf]]
