@@ -1,0 +1,1 @@
+[[PDF of paper|media/2010-lamm-how-do-we-empathize-with-someone-who-is-not-like-us-a-functional-magnetic-resonance-imaging-study.pdf]]
