@@ -12,6 +12,7 @@
   * [Empathy vs. Sympathy](http://www.diffen.com/difference/Empathy_vs_Sympathy)
 
 # Scientific papers
+  * [[2014 - Dissociating the ability and propensity for empathy|2014-keysers-dissociating-the-ability-and-propensity-for-empathy]]
   * [[2014 - Reply: Spontaneous versus deliberate vicarious representations: different routes to empathy in psychopathy and autism|http://brain.oxfordjournals.org/content/early/2014/02/05/brain.awt376.extract]]
     * Not available - emailed author
   * [[2013 - Concurrent and prospective effects of psychopathic traits on affective and cognitive empathy in a community sample of late adolescents|http://onlinelibrary.wiley.com/doi/10.1111/jcpp.12052/abstract]]
