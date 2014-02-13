@@ -1,0 +1,1 @@
+[[PDF of paper|media/2008-lamm-perspective-taking-is-associated-with-specific-facial-responses-during-empathy-for-pain.pdf]]
