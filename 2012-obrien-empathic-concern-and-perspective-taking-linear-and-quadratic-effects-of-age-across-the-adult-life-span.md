@@ -1,1 +1,1 @@
-[[PDF of paper|media/2012-obrien-empathic-concern-and-perspective-taking-linear-and-quadratic-effects-of-age-across-the-adult-life-span]]
+[[PDF of paper|media/2012-obrien-empathic-concern-and-perspective-taking-linear-and-quadratic-effects-of-age-across-the-adult-life-span.pdf]]
