@@ -32,6 +32,7 @@
     * Not Accessible
   * [[2013 - Differential pattern of functional brain plasticity after compassion and empathy training|2013-singer-differential-pattern-of-functional-brain-plasticity-after-compassion-and-empathy-training]]
   * [[2013 - Empathy circuits|2013-Empathy-circuits]]
+  * [[2012 - The neuroscience of empathy: progress, pitfalls and promise|2012-zaki-the-neuroscience-of-empathy-progress-pitfalls-and-promise]]
   * [[2012 - The Neural Basis of Empathy|2012-The-Neural-Basis-of-Empathy]]
   * [[2012 - Empathic Concern and Perspective Taking: Linear and Quadratic Effects of Age Across the Adult Life Span|http://psychsocgerontology.oxfordjournals.org/content/68/2/168.short]]
     * Not accessible - emailed author
