@@ -52,6 +52,7 @@
   * [[2006 - The Sensorimotor Side of Empathy for Pain|2006-avenanti-the-sensorimotor-side-of-empathy-for-pain]]
   * [[2006 - The neuronal basis and ontogeny of empathy and mind reading: Review of literature and implications for future research|2006-singer-neuronal-basis-and-ontogeny-of-empathy]]
   * [[2006 - Cognitive Empathy and Emotional Empathy in Human Behavior and Evolution|2006-smith-cognitive-empathy-and-emotional-empathy-in-human-behavior-and-evolution]]
+  * [[2006 - The empathic brain: how, when and why?|2006-vignemont-the-empathic-brain-how-when-and-why]]
   * [[2005 - Transcranial magnetic stimulation|2005-avenanti-transcranial-magnetic-stimulation]]
   * [[2005 - The painful side of empathy|2005-singer-the-painful-side-of-empathy]]
   * [[2005 - Impaired "Affective Theory of Mind" Is Associated with Right Ventromedial Prefrontal Damage|2005-tsoory-impaired-affective-theory-of-mind]]
