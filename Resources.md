@@ -8,7 +8,7 @@
   * [Wikipedia: Empathy](http://en.wikipedia.org/wiki/Empathy) (I know, I know, but it's a long a detailed article we can start from!)
   * [List of PsychologyToday Articles about Empathy](http://www.psychologytoday.com/search/query?keys=empathy)
   * [Start Empathy (Teaching Children Empathy)](http://startempathy.org/)
-  * [The Power of Empathy (Brene Brown Talk)](http://www.youtube.com/watch?v=1Evwgu369Jw)
+  * C - [The Power of Empathy (Brene Brown Talk)](http://www.youtube.com/watch?v=1Evwgu369Jw)
   * [Empathy vs. Sympathy](http://www.diffen.com/difference/Empathy_vs_Sympathy)
 
 # Scientific papers
