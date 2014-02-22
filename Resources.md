@@ -9,6 +9,7 @@
   * [List of PsychologyToday Articles about Empathy](http://www.psychologytoday.com/search/query?keys=empathy)
   * [Start Empathy (Teaching Children Empathy)](http://startempathy.org/)
   * C - [The Power of Empathy (Brene Brown Talk)](http://www.youtube.com/watch?v=1Evwgu369Jw)
+  * C - [Roman Krznaric - The Six Habits of Highly Empathic People](http://www.youtube.com/watch?v=G9jC1ThqTNo)
   * [Empathy vs. Sympathy](http://www.diffen.com/difference/Empathy_vs_Sympathy)
 
 # Scientific papers
