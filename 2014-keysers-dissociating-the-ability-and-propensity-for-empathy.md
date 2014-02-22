@@ -7,8 +7,8 @@ The level of empathy experienced may be influenced by a number of external facto
 
 Measuring ability for empathy is best facilitated by providing some direction, encouragement, or reward for empathizing, while measuring propensity is best facilitated by providing none of these, or possibly the opposite.
 
-It was observed that certain distinct brain regions activate during empathy regardless of the empathetic circumstance, and are thus viewed as 'core' empathetic regions. Others will activate to varying degrees based on the particular circumstance being empathized with, wether or not they are empathizing to meet some specific goal, or wether they are attempting to regulate the level of empathy they are experiencing.
+It was observed that certain distinct brain regions activate during empathy regardless of the empathetic circumstance, and are thus viewed as 'core' empathetic regions. Others will activate to varying degrees based on the particular circumstance being empathized with, whether or not they are empathizing to meet some specific goal, or whether they are attempting to regulate the level of empathy they are experiencing.
 
-Mapping specific treatments (eg. meditation) as to wether they affect the propensity or ability for empathy could be a valuable tool for more effective therapeutic programs.
+Mapping specific treatments (eg. meditation) as to whether they affect the propensity or ability for empathy could be a valuable tool for more effective therapeutic programs.
 
 [[PDF of paper|media/2014-keysers-dissociating-the-ability-and-propensity-for-empathy.pdf]]
