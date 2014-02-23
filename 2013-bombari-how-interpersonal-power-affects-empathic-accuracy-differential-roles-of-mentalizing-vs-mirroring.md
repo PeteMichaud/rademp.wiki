@@ -1,5 +1,20 @@
 # How interpersonal power affects empathic accuracy: differential roles of mentalizing vs. mirroring?
 
+### Chad's summary
+Empathetic accuracy (how closely an observer's sense of the target's state matches the target's actual state) is examined as a function of interpersonal power. Previous research is unclear if power increases or decreases EA. These discrepancies might be explained by experimental inconsistencies, such as the fact that different EA tests measure different skills.
+
+EA is established by the mechanisms of mentalizing and mirroring. Mentalizing is the ability to infer another's mental state, while mirroring is an automatic process of activation of similar neural pathways in the observer.
+
+Different aspects of EA may require different engagement of mirroring and/or mentalizing, for example, mirroring may be more involved in facial expression recognition. Also, both mirroring and mentalizing may be influenced by various expressions of power.
+
+Construal level theory predicts that higher power people feel more psychological distance from lower power people. The brain area activated when the high power person observes this difference is identical to an area also associated with mentalizing, thus they may be more prone to use mentalizing when assessing the state of the other. This appears to operate similarly for lower power people, as they are more focused on other, which also activates the same brain region.
+
+High power people tend to be more expressive than low power people, which may be the result of them engaging their mirroring system more, which is evidence for why high power people score better on facial expression recognition tests.
+
+Several theories predict that high power people are more attuned and flexible, which would give them greater facility in switching between mentalizing and mirroring, depending on what the task requires.
+
+The study predicts that by separating out experiments to target how mirroring and mentalizing are impacted by power, more consistent results could be obtained than previously.
+
 Dario Bombari,1,2,* Marianne Schmid Mast,1,2 Tobias Brosch,2,3 and David Sander2,3
 
 ## Abstract
