@@ -1,4 +1,5 @@
 # How interpersonal power affects empathic accuracy: differential roles of mentalizing vs. mirroring?
+Dario Bombari,1,2,* Marianne Schmid Mast,1,2 Tobias Brosch,2,3 and David Sander2,3
 
 ### Chad's summary
 Empathetic accuracy (how closely an observer's sense of the target's state matches the target's actual state) is examined as a function of interpersonal power. Previous research is unclear if power increases or decreases EA. These discrepancies might be explained by experimental inconsistencies, such as the fact that different EA tests measure different skills.
@@ -13,9 +14,7 @@ High power people tend to be more expressive than low power people, which may be
 
 Several theories predict that high power people are more attuned and flexible, which would give them greater facility in switching between mentalizing and mirroring, depending on what the task requires.
 
-The study predicts that by separating out experiments to target how mirroring and mentalizing are impacted by power, more consistent results could be obtained than previously.
-
-Dario Bombari,1,2,* Marianne Schmid Mast,1,2 Tobias Brosch,2,3 and David Sander2,3
+The study predicts that by separating out experiments to target how mirroring and mentalizing are each impacted by power, more consistent results could be obtained than previously.
 
 ## Abstract
 
