@@ -1,5 +1,5 @@
 # Articles
-  * C - [[Brain research shows psychopathic criminals do not lack empathy|2013-oxford-psychopathic-criminals-do-not-lack-empathy]]
+  * CP - [[Brain research shows psychopathic criminals do not lack empathy|2013-oxford-psychopathic-criminals-do-not-lack-empathy]]
   * C - [The case against empathy](http://www.newyorker.com/arts/critics/atlarge/2013/05/20/130520crat_atlarge_bloom)
   * C - [What's wrong with empathy (response to Bloom's article)](http://www.psychologytoday.com/blog/good-thinking/201310/whats-wrong-empathy)
 
