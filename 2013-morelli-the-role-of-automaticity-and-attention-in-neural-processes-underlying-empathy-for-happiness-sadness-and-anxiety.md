@@ -1,6 +1,12 @@
 # The role of automaticity and attention in neural processes underlying empathy for happiness, sadness, and anxiety
 
-### Chad's summary
+## Abstract
+
+Although many studies have examined the neural basis of empathy, relatively little is known about how empathic processes are affected by different attentional conditions. Thus, we examined whether instructions to empathize might amplify responses in empathy-related regions and whether cognitive load would diminish the involvement of these regions. Thirty-two participants completed a functional magnetic resonance imaging session assessing empathic responses to individuals experiencing happy, sad, and anxious events. Stimuli were presented under three conditions: watching naturally, actively empathizing, and under cognitive load. Across analyses, we found evidence for a core set of neural regions that support empathic processes (dorsomedial prefrontal cortex, DMPFC; medial prefrontal cortex, MPFC; temporoparietal junction, TPJ; amygdala; ventral anterior insula, AI; and septal area, SA). Two key regions—the ventral AI and SA—were consistently active across all attentional conditions, suggesting that they are automatically engaged during empathy. In addition, watching vs. empathizing with targets was not markedly different and instead led to similar subjective and neural responses to others' emotional experiences. In contrast, cognitive load reduced the subjective experience of empathy and diminished neural responses in several regions related to empathy and social cognition (DMPFC, MPFC, TPJ, and amygdala). The results reveal how attention impacts empathic processes and provides insight into how empathy may unfold in everyday interactions.
+Keywords: empathy, attention, automaticity, cognitive load, fMRI, happiness, sadness, anxiety
+
+
+## Chad's summary
 Many previous research studies have begun to map specific types of empathy, Theory of Mind, and pro-social behavior capacities to specific brain regions. This study posits that the core empathy circuit is a combination of the medial prefrontal cortex (MPFC), dorsomedial prefrontal cortex (DMPFC), ventromedial prefrontal cortex (VMPFC), amygdala, ventral anterior insula (AI), and septal area (SA). Empathy for the emotions of happiness, sadness, and anxiety were examined.
 
 Previous research was mixed on how empathy was affected by cognitive load, with earlier studies suggesting that cognitive load had no impact on empathy, and later studies indicating the opposite, except for individuals with high trait empathy.
@@ -13,10 +19,34 @@ Actual results demonstrated no significant difference in empathy response betwee
 
 Cognitive load reduces activity in several of the core empathy-related regions and social cognition-related regions, suggesting that empathetic response is not entirely automatic, which challenges the assumptions of the Perception-Action model.
 
-## Abstract
+## Summary (Pete)
 
-Although many studies have examined the neural basis of empathy, relatively little is known about how empathic processes are affected by different attentional conditions. Thus, we examined whether instructions to empathize might amplify responses in empathy-related regions and whether cognitive load would diminish the involvement of these regions. Thirty-two participants completed a functional magnetic resonance imaging session assessing empathic responses to individuals experiencing happy, sad, and anxious events. Stimuli were presented under three conditions: watching naturally, actively empathizing, and under cognitive load. Across analyses, we found evidence for a core set of neural regions that support empathic processes (dorsomedial prefrontal cortex, DMPFC; medial prefrontal cortex, MPFC; temporoparietal junction, TPJ; amygdala; ventral anterior insula, AI; and septal area, SA). Two key regions—the ventral AI and SA—were consistently active across all attentional conditions, suggesting that they are automatically engaged during empathy. In addition, watching vs. empathizing with targets was not markedly different and instead led to similar subjective and neural responses to others' emotional experiences. In contrast, cognitive load reduced the subjective experience of empathy and diminished neural responses in several regions related to empathy and social cognition (DMPFC, MPFC, TPJ, and amygdala). The results reveal how attention impacts empathic processes and provides insight into how empathy may unfold in everyday interactions.
-Keywords: empathy, attention, automaticity, cognitive load, fMRI, happiness, sadness, anxiety
+* Research suggests that **similarity to the target** and **familiarity with the
+  experience** increase empathy
+* Empathy can be either automatic or deliberate
+* Attention (or lack thereof) affects our capacity to automatically empathize
+* There seems to be core brain structures involved in empathy, in addition to
+  many other regions that are activated depending the type of empathy and whether
+  it's automatic or deliberate
+* Empathy is generally reduced under cognitive load. One study
+  (Rameson et al., 2012) showed that people with the highest empathy were
+  unaffected cognitive load
+    * Pete Speculation: maybe the highest empathy people are also particularly
+    intelligent, such that the "cognitive load" was not significant for them?
+    Could there be a positive correlation between empathy and intelligence?
+* Sample was 32 male undergrads, average age around 20. Test cases were staged
+  photographs. Not too impressive. Good news is that fMRI was used to measure
+  results (compared to subjective responses as well).
+* Standard Deviations for the results are exceptionally high, and the difference
+  between empathy under the various conditions only fluctuated by approximately
+  1 SD
+* "putting people under cognitive load while looking at emotional stimuli may
+  reduce activity in regions associated with social cognition and emotional
+  arousal and increase neural activity in regions associated with attention and
+  effort"
+* "SA [septal area] and ventral AI [ventral anterior insula] seem to be
+  automatically engaged during empathy, regardless of attentional conditions"
+
 
 ## Introduction
 
