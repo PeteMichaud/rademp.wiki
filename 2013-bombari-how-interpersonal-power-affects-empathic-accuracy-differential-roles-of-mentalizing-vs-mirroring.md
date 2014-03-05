@@ -1,7 +1,14 @@
 # How interpersonal power affects empathic accuracy: differential roles of mentalizing vs. mirroring?
-Dario Bombari,1,2,* Marianne Schmid Mast,1,2 Tobias Brosch,2,3 and David Sander2,3
 
-### Chad's summary
+Dario Bombari, Marianne Schmid Mast, Tobias Brosch, David Sander
+
+
+## Abstract
+
+Empathic accuracy (EA)—the correct assessment of the affective states and thoughts of a social partner—affects social behavior and the outcome of interpersonal interactions. Growing evidence has shown that interpersonal power of a perceiver affects EA when assessing a target. This picture, however, is not obvious; there is evidence supporting both the idea that power can improve EA or impair it. Moreover, the mechanisms through which high power individuals are more (or less) accurate at reading others' minds are unknown. The present article provides a new perspective on the power-EA link by investigating how two core abilities involved in EA, mentalizing and mirroring, can explain when and how power is related to EA. The inclusion of findings from neuroimaging studies on mentalizing and mirroring adds a cognitive neuroscience perspective to the power-EA research that has traditionally been conducted in a social psychological framework. The extent to which a given EA-test requires mentalizing or mirroring and the way power affects both of them could explain the contrasting findings. In addition, the analysis of the neural substrates of mentalizing and mirroring may provide new insight into the relationship between power and EA.
+Keywords: power, empathic accuracy, mentalizing, mirroring, interpersonal sensitivity
+
+## Chad's summary
 Empathetic accuracy (how closely an observer's sense of the target's state matches the target's actual state) is examined as a function of interpersonal power. Previous research is unclear if power increases or decreases EA. These discrepancies might be explained by experimental inconsistencies, such as the fact that different EA tests measure different skills.
 
 EA is established by the mechanisms of mentalizing and mirroring. Mentalizing is the ability to infer another's mental state, while mirroring is an automatic process of activation of similar neural pathways in the observer.
@@ -16,10 +23,16 @@ Several theories predict that high power people are more attuned and flexible, w
 
 The study predicts that by separating out experiments to target how mirroring and mentalizing are each impacted by power, more consistent results could be obtained than previously.
 
-## Abstract
+## Summary (Pete)
 
-Empathic accuracy (EA)—the correct assessment of the affective states and thoughts of a social partner—affects social behavior and the outcome of interpersonal interactions. Growing evidence has shown that interpersonal power of a perceiver affects EA when assessing a target. This picture, however, is not obvious; there is evidence supporting both the idea that power can improve EA or impair it. Moreover, the mechanisms through which high power individuals are more (or less) accurate at reading others' minds are unknown. The present article provides a new perspective on the power-EA link by investigating how two core abilities involved in EA, mentalizing and mirroring, can explain when and how power is related to EA. The inclusion of findings from neuroimaging studies on mentalizing and mirroring adds a cognitive neuroscience perspective to the power-EA research that has traditionally been conducted in a social psychological framework. The extent to which a given EA-test requires mentalizing or mirroring and the way power affects both of them could explain the contrasting findings. In addition, the analysis of the neural substrates of mentalizing and mirroring may provide new insight into the relationship between power and EA.
-Keywords: power, empathic accuracy, mentalizing, mirroring, interpersonal sensitivity
+* Empathic Accuracy (EA) is affected by power dynamics between people
+* 2 core abilities of EA are *mentalizing* and *mirroring*.
+  * **Mentalizing**: making inferences about another's state based on behaviors
+  * **Mirroring**: simulating the state of the other to understand the content
+    of his/her mind
+* Whether the effect is positive or negative is unclear from current research,
+  but there are some possible avenues of study that could tease out the outcomes
+  and mechanisms.
 
 ## Introduction
 
