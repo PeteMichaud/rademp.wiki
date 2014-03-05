@@ -18,7 +18,7 @@
   * [[2013 - Concurrent and prospective effects of psychopathic traits on affective and cognitive empathy in a community sample of late adolescents|http://onlinelibrary.wiley.com/doi/10.1111/jcpp.12052/abstract]]
     * Not available - tried to email author, dead email address
   * [[2013: CP - The role of automaticity and attention in neural processes underlying empathy for happiness, sadness, and anxiety|2013-morelli-the-role-of-automaticity-and-attention-in-neural-processes-underlying-empathy-for-happiness-sadness-and-anxiety]]
-  * [[2013: C - How interpersonal power affects empathic accuracy: differential roles of mentalizing vs. mirroring?|2013-bombari-how-interpersonal-power-affects-empathic-accuracy-differential-roles-of-mentalizing-vs-mirroring]]
+  * [[2013: CP - How interpersonal power affects empathic accuracy: differential roles of mentalizing vs. mirroring?|2013-bombari-how-interpersonal-power-affects-empathic-accuracy-differential-roles-of-mentalizing-vs-mirroring]]
   * [[2013 - Dynamic functional integration of distinct neural empathy systems|2013-shamay-tsoory-dynamic-functional-integration-of-distinct-neural-empathy-systems]]
     * Not Accessible - emailed author
   * [[2013 - Aging, Empathy, and Prosociality|http://psychsocgerontology.oxfordjournals.org/content/early/2013/10/04/geronb.gbt091.short]]
