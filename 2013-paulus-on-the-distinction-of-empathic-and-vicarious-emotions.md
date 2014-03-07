@@ -2,6 +2,22 @@
 
 Frieder M. Paulus,1,2,* Laura Müller-Pinzler,1 Stefan Westermann,1 and Sören Krach1,*
 
+### Chad's notes
+
+Empathy and vicarious emotions are distinct, the former being a subset of the latter. Both are achieved using one of two processes: mirroring and/or mentalizing. Mirroring is a direct neural mapping of a target's experience in the observer, while mentalizing involves a projection of the observer into the target's experience.
+
+Mirroring has been demonstrated via social neuroscience, as similar brain regions are activated when one experiences pain as when one watches another experience pain.
+
+Specific brain regions which deal with reflection or imagining past or future events are also activated when mentalizing.
+
+The authors distinguish vicarious emotion as one the observer experiences while observing the target, but the target isn't experiencing the emotion. This can be explained by the observer projecting their own perspective into the situation. Mirroring is also not an exact replication of the target's state, as the observer has other mental processes adding to the experience. Mirror activity has also been observed in subjects when the object has no experience whatsoever.
+
+The authors argue that these vicarious emotions can have some benefit, such as situations where the target is unaware of a threat. This is a more flexible process than limiting experiences to only ones that are shared with the target, and speaks to the ability of observers to perceive a situation that impacts the target at multiple levels.
+
+In the context of empathetic emotion, observers may or may not be experiencing a matching emotion to the target, and may or may not believe they are. Combining these two possibilities leads to four possible states.
+
+Behavioral studies have indicated one approach to understanding another's mind by beginning from their own perspective, then making adjustments based on differences between themselves and the target (both at an individual level, and a contextual level). By focusing on this process of anchoring and adjustment, more knowledge might be gained about  the transitions between vicarious and empathetic emotions. Another level of learning could be gained by applying different contextual demands during this process; it's possible that despite mirroring and mentalizing frameworks being functional, a dysfunction in the anchoring/adjustment system could lead to overall dysfunction.
+
 ## Abstract
 
 In the introduction to the special issue “The Neural Underpinnings of Vicarious Experience” the editors state that one “may feel embarrassed when witnessing another making a social faux pas”. In our commentary we address this statement and ask whether this example introduces a vicarious or an empathic form of embarrassment. We elaborate commonalities and differences between these two forms of emotional experiences and discuss their underlying mechanisms. We suggest that both, vicarious and empathic emotions, originate from the simulation processes mirroring and mentalizing that depend on anchoring and adjustment. We claim the term “empathic emotion” to be reserved exclusively for incidents where perceivers and social targets have shared affective experience, whereas “vicarious emotion” offers a wider scope and also includes non-shared affective experiences. Both are supposed to be highly functional in social interactions.
