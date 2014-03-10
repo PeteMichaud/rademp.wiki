@@ -45,6 +45,7 @@
   * [[2010 - Empathic choice involves vmPFC value signals that are modulated by social processing implemented in IPL|2010-janowski-empathic-choice-involves-vmpfc-value-signals-that-are-modulated-by-social-processing-implemented-in-ipl]]
   * [[2010 - Shared Neural Circuits for Mentalizing about the Self and Others|2010-baren-cohen-shared-neural-circuits-for-mentalizing-about-the-self-and-others]]
   * [[2010 - How Do We Empathize with Someone Who Is Not Like Us? A Functional Magnetic Resonance Imaging Study|2010-lamm-how-do-we-empathize-with-someone-who-is-not-like-us-a-functional-magnetic-resonance-imaging-study]]
+  * [[2009 - Unpacking the Informational Bases of Empathic Accuracy|2009-zaki-unpacking-the-informational-basis-of-empathetic-accuracy]]
   * [[2009 - Analyzing the “nature” and “specific effectiveness” of clinical empathy: A theoretical overview and contribution towards a theory-based research agenda|http://www.sciencedirect.com/science/article/pii/S0738399108006290]]
     * Not available - emailed author
   * [[2009 - The Blame Game: The Effect of Responsibility and Social Stigma on Empathy for Pain|2009-decety-the-blame-game-the-effect-of-responsibility-and-social-stigma-on-empathy-for-pain]]
