@@ -9,7 +9,7 @@ Qianfeng Wang
 Zoltan Dienes
 Zhiliang Yang
 
-[PDF of Full Paper](media/2013-guo-exposure-to-violence-reduces-empathetic-responses-to-others-pain)
+[PDF of Full Paper](media/2013-guo-exposure-to-violence-reduces-empathetic-responses-to-others-pain.pdf)
 
 ## Abstract
 Past researches showed that empathy for pain not only triggers a resonance mechanism between other
