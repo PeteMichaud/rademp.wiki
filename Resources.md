@@ -51,6 +51,7 @@
   * [[2009 - The Blame Game: The Effect of Responsibility and Social Stigma on Empathy for Pain|2009-decety-the-blame-game-the-effect-of-responsibility-and-social-stigma-on-empathy-for-pain]]
   * [[2009 - The Social Neuroscience of Empathy|2009-The-Social-Neuroscience-of-Empathy]]
   * [[2009 - Empathy: A Social Cognitive Neuroscience Approach|2009-rameson-empathy-a-social-cognitive-neuroscience-approach]]
+  * [[2008 - Different toolkits for different mind readers|2008-downey-different-toolkits-for-different-mind-readers]]
   * [[2008 - Empathy Hurts|2008-loggia-empathy-hurts]]
   * [[2008 - Perspective taking is associated with specific facial responses during empathy for pain|2008-lamm-perspective-taking-is-associated-with-specific-facial-responses-during-empathy-for-pain]]
   * [[2007 - Age norms for impulsiveness, venturesomeness and empathy in adults|2007-eysenck-age-norms-for-impulsiveness]]
