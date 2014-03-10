@@ -2,11 +2,11 @@
 
 Harrison Lewis
 
+[PDF of Full Paper](media/2013-lewis-empathism.pdf)
+
 ### Chad's summary
 
 The author asserts that large amount of personal information sharing on the internet is rooted in a desire to be included and empathized with. A distinction is made between outward empathism (seeking recognition of an opinion on an external matter) and inward empathism (appealing to the similarities between sharer and reader).
-
-[PDF of Full Paper](media/2013-lewis-empathism.pdf)
 
 ##Intro
 
