@@ -4,9 +4,24 @@ Harrison Lewis
 
 [PDF of Full Paper](media/2013-lewis-empathism.pdf)
 
-### Chad's summary
+## Chad's summary
 
-The author asserts that large amount of personal information sharing on the internet is rooted in a desire to be included and empathized with. A distinction is made between outward empathism (seeking recognition of an opinion on an external matter) and inward empathism (appealing to the similarities between sharer and reader).
+The author asserts that large amount of personal information sharing on the
+internet is rooted in a desire to be included and empathized with. A distinction
+is made between outward empathism (seeking recognition of an opinion on an
+external matter) and inward empathism (appealing to the similarities between
+sharer and reader).
+
+## Summary (Pete)
+
+* Dude needs an editor, stat. Not sure this was really worth reading, it has
+  some ok ideas but...
+* Outward Empathism: attention seeking
+* Inward Empathism: traditional empathy (or the attempt at it)
+* Empathetic Animosity: bullying behavior designed to align the bully's social
+  circle to dislike whatever or whoever the bully dislikes
+* "Like if you support cancer survivors" is a cheap way to show yourself that
+  you're a good person
 
 ##Intro
 
