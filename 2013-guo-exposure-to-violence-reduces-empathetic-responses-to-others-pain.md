@@ -36,6 +36,18 @@ Zhiliang Yang
 * To their credit, the effect *was* significant, not marginal, so a better study
   design could well support their findings
 
+## Chad's summary
+
+Study aims to determine if the contextual factor of viewing violent video an observer's empathetic response to a target experiencing pain. Prior studies have shown and inverse relationship between long-term exposure to media violence and sensitivity to real violence (desensitization).
+
+Will similar effects be seen with short term exposure? 20 participants watched violent video clips, then were scanned with fMRI while viewing photos of others in pain. Afterwards, they rated how painful the experience of the photo targets was, and and took the emotional contagion scale test.
+
+fMRI indicated activation of regions known for encoding the emotional dimension of pain. However, the short term video exposure did not have a significant impact on the regions known for sensory encoding of pain, unlike other studies focused on long-term exposure, which suggests that shorter term exposure has more of an impact on the emotional processing than the sensory processing.
+
+The test group's gap between ratings of painful vs. non-painful situations was narrower than the control group. This was correlated with the degree of brain activation as measured with fMRI. Overall, fMRI measured less empathetic response in the test group than in the control group when viewing painful photos.
+
+There was also a correlation between individual subjective rating of pain and the degree of brain activation.
+
 ## Abstract
 Past researches showed that empathy for pain not only triggers a resonance mechanism between other
 and self, but also is modulated by contextual factors. Using functional magnetic resonance imaging, the
