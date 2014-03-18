@@ -31,7 +31,7 @@
   * [[2013: CP - Exposure to violence reduces empathetic responses to other’s pain|2013-guo-exposure-to-violence-reduces-empathetic-responses-to-others-pain]]
   * [[2013 - Is Low Therapist Empathy Toxic?|2013-moyers-is-low-therapist-empathy-toxic]]
     * Not Accessible
-  * [[2013 - Differential pattern of functional brain plasticity after compassion and empathy training|2013-singer-differential-pattern-of-functional-brain-plasticity-after-compassion-and-empathy-training]]
+  * [[2013 P - Differential pattern of functional brain plasticity after compassion and empathy training|2013-singer-differential-pattern-of-functional-brain-plasticity-after-compassion-and-empathy-training]]
   * [[2013 - Empathy circuits|2013-Empathy-circuits]]
   * [[2012 - The neuroscience of empathy: progress, pitfalls and promise|2012-zaki-the-neuroscience-of-empathy-progress-pitfalls-and-promise]]
   * [[2012 - The Neural Basis of Empathy|2012-The-Neural-Basis-of-Empathy]]
