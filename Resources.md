@@ -10,8 +10,8 @@
   * [Start Empathy (Teaching Children Empathy)](http://startempathy.org/)
   * C - [The Power of Empathy (Brene Brown Talk)](http://www.youtube.com/watch?v=1Evwgu369Jw)
   * C - [Roman Krznaric - The Six Habits of Highly Empathic People](http://www.youtube.com/watch?v=G9jC1ThqTNo)
-  * C - [Empathy vs. Sympathy](http://www.diffen.com/difference/Empathy_vs_Sympathy)
-  * C - [Gaming's New Frontier](http://www.polygon.com/2013/5/9/4313246/gamings-new-frontier-cancer-depression-suicide)
+  * [Empathy vs. Sympathy](http://www.diffen.com/difference/Empathy_vs_Sympathy)
+  * [Gaming's New Frontier](http://www.polygon.com/2013/5/9/4313246/gamings-new-frontier-cancer-depression-suicide)
   * C - [Positive Psychology Speech by Dr. Martin E.P. Seligman](http://www.ppc.sas.upenn.edu/lincspeech.htm)
 
 # Scientific papers
