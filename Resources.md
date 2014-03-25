@@ -33,9 +33,9 @@
   * [[2013: CP - Exposure to violence reduces empathetic responses to other’s pain|2013-guo-exposure-to-violence-reduces-empathetic-responses-to-others-pain]]
   * [[2013 - Is Low Therapist Empathy Toxic?|2013-moyers-is-low-therapist-empathy-toxic]]
     * Not Accessible
-  * [[2013 CP - Differential pattern of functional brain plasticity after compassion and empathy training|2013-singer-differential-pattern-of-functional-brain-plasticity-after-compassion-and-empathy-training]]
-  * [[2013 - Empathy circuits|2013-Empathy-circuits]]
-  * [[2012 - The neuroscience of empathy: progress, pitfalls and promise|2012-zaki-the-neuroscience-of-empathy-progress-pitfalls-and-promise]]
+  * [[2013: CP - Differential pattern of functional brain plasticity after compassion and empathy training|2013-singer-differential-pattern-of-functional-brain-plasticity-after-compassion-and-empathy-training]]
+  * [[2013: C - Empathy circuits|2013-Empathy-circuits]]
+  * [[2012: C - The neuroscience of empathy: progress, pitfalls and promise|2012-zaki-the-neuroscience-of-empathy-progress-pitfalls-and-promise]]
   * [[2012 - The Neural Basis of Empathy|2012-The-Neural-Basis-of-Empathy]]
   * [[2012 - Empathic Concern and Perspective Taking: Linear and Quadratic Effects of Age Across the Adult Life Span|2012-obrien-empathic-concern-and-perspective-taking-linear-and-quadratic-effects-of-age-across-the-adult-life-span]]
   * [2012 - The Importance of Empathy in the Therapeutic Alliance](http://onlinelibrary.wiley.com/doi/10.1002/j.2164-490X.2003.tb00168.x/abstract)
