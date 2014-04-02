@@ -1,5 +1,27 @@
 # Empathy circuits
 
+[[paper|media/2013-singer-empathy-circuits.pdf]]
+
+## Summary (Pete)
+
+*  Empathy is inferring the emotional state of another person by generating isomorphic emotions while knowing that the emotions are coming from the other person
+*  Empathy is not entirely involuntary--it's moderated by context, beliefs, moods, etc.
+*  Core brain regions shared between empathic experiences and first person experiences are: anterior insula
+(AI), and the boundary area between posterior anterior and anterior medial cingulate cortex (pACC/aMCC; BA 24b)
+*  Elemants that contribute to the sensation of empathy:
+  * Regulation of Empathy
+    * Appraisal Generation
+    * Perspective Taking
+    * Affect Generation 
+  * Generation of Empathy
+    * Mentalization/Knowledge
+    * Perception/action-observation
+  * Modulation of Empathy
+    * Characteristics of empathiser (gender, mood, motivation, personality traits)
+    * Relationship between empathizer and object of empathy (valuation of other, affective link, similarity)
+    * Features of others emotional state (valence, intensity, salience)
+    * Contextual appraisal (perceived context, beliefs about others affective states)
+
 ## Chad's Summary
 
 Empathy is defined as the observer generating a similar affective state in themselves as the target, that the observer is aware is a function of the state of the target.
@@ -13,5 +35,3 @@ Various contextual factors can influence the strength of the empathetic response
 Areas associated with the emotional regulation strategy of reappraisal have also been found to be activated in situations where subjects took a more active role in empathizing.  Compassion training allowed subjects to experience more positive affect and less distressing emotions when empathizing with others.
 
 These results indicate empathy is a highly malleable and potentially controllable process.
-
-[[paper|media/2013-singer-empathy-circuits.pdf]]
