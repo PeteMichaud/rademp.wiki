@@ -11,6 +11,8 @@
   * C - [The Power of Empathy (Brene Brown Talk)](http://www.youtube.com/watch?v=1Evwgu369Jw)
   * C - [Roman Krznaric - The Six Habits of Highly Empathic People](http://www.youtube.com/watch?v=G9jC1ThqTNo)
   * C - [Empathy vs. Sympathy](http://www.diffen.com/difference/Empathy_vs_Sympathy)
+  * [Gaming's New Frontier](http://www.polygon.com/2013/5/9/4313246/gamings-new-frontier-cancer-depression-suicide)
+  * [Positive Psychology Speech by Dr. Martin E.P. Seligman](http://www.ppc.sas.upenn.edu/lincspeech.htm)
 
 # Scientific papers
   * [[2014: CP - Dissociating the ability and propensity for empathy|2014-keysers-dissociating-the-ability-and-propensity-for-empathy]]
@@ -31,11 +33,11 @@
   * [[2013: CP - Exposure to violence reduces empathetic responses to other’s pain|2013-guo-exposure-to-violence-reduces-empathetic-responses-to-others-pain]]
   * [[2013 - Is Low Therapist Empathy Toxic?|2013-moyers-is-low-therapist-empathy-toxic]]
     * Not Accessible
-  * [[2013 P - Differential pattern of functional brain plasticity after compassion and empathy training|2013-singer-differential-pattern-of-functional-brain-plasticity-after-compassion-and-empathy-training]]
-  * [[2013 - Empathy circuits|2013-Empathy-circuits]]
-  * [[2012 - The neuroscience of empathy: progress, pitfalls and promise|2012-zaki-the-neuroscience-of-empathy-progress-pitfalls-and-promise]]
-  * [[2012 - The Neural Basis of Empathy|2012-The-Neural-Basis-of-Empathy]]
-  * [[2012 - Empathic Concern and Perspective Taking: Linear and Quadratic Effects of Age Across the Adult Life Span|2012-obrien-empathic-concern-and-perspective-taking-linear-and-quadratic-effects-of-age-across-the-adult-life-span]]
+  * [[2013: CP - Differential pattern of functional brain plasticity after compassion and empathy training|2013-singer-differential-pattern-of-functional-brain-plasticity-after-compassion-and-empathy-training]]
+  * [[2013: CP - Empathy circuits|2013-Empathy-circuits]]
+  * [[2012: C - The neuroscience of empathy: progress, pitfalls and promise|2012-zaki-the-neuroscience-of-empathy-progress-pitfalls-and-promise]]
+  * [[2012: C - The Neural Basis of Empathy|2012-The-Neural-Basis-of-Empathy]]
+  * [[2012: C - Empathic Concern and Perspective Taking: Linear and Quadratic Effects of Age Across the Adult Life Span|2012-obrien-empathic-concern-and-perspective-taking-linear-and-quadratic-effects-of-age-across-the-adult-life-span]]
   * [2012 - The Importance of Empathy in the Therapeutic Alliance](http://onlinelibrary.wiley.com/doi/10.1002/j.2164-490X.2003.tb00168.x/abstract)
     * Not Accessible - requested paper copy from author
   * [[2012 - The Neural Correlates of Empathy: Experience, Automaticity, and Prosocial Behavior|http://www.mitpressjournals.org/doi/abs/10.1162/jocn_a_00130]]
